@@ -1,0 +1,178 @@
+\begin{thebibliography}{10}
+
+\bibitem{may1972will}
+RM May, Will a large complex system be stable?
+\newblock {\em\protect\JournalTitle{Nature}} \textbf{238}, 413--414 (1972).
+
+\bibitem{levin2017markov}
+DA Levin, Y Peres, EL Wilmer, {\em Markov Chains and Mixing Times}.
+\newblock (American Mathematical Society), (2017).
+
+\bibitem{scheffer2009early}
+M Scheffer, et~al., Early-warning signals for critical transitions.
+\newblock {\em\protect\JournalTitle{Nature}} \textbf{461}, 53--59 (2009).
+
+\bibitem{anderson1958absence}
+PW Anderson, Absence of diffusion in certain random lattices.
+\newblock {\em\protect\JournalTitle{Physical Review}} \textbf{109}, 1492--1505
+  (1958).
+
+\bibitem{wilson1967statistical}
+AG Wilson, A statistical theory of spatial distribution models.
+\newblock {\em\protect\JournalTitle{Transportation Research}} \textbf{1},
+  253--269 (1967).
+
+\bibitem{divece2022gravity}
+M Di~Vece, D Garlaschelli, T Squartini, Gravity models of networks: From
+  maximum entropy to the newtonian limit.
+\newblock {\em\protect\JournalTitle{Physics Reports}} \textbf{957}, 1--73
+  (2022).
+
+\bibitem{granovetter1973strength}
+MS Granovetter, The strength of weak ties.
+\newblock {\em\protect\JournalTitle{American Journal of Sociology}}
+  \textbf{78}, 1360--1380 (1973).
+
+\bibitem{manski1993identification}
+CF Manski, Identification of endogenous social effects: The reflection problem.
+\newblock {\em\protect\JournalTitle{The Review of Economic Studies}}
+  \textbf{60}, 531--542 (1993).
+
+\bibitem{chernozhukov2018double}
+V Chernozhukov, et~al., Double/debiased machine learning for treatment and
+  structural parameters.
+\newblock {\em\protect\JournalTitle{The Econometrics Journal}} \textbf{21},
+  C1--C68 (2018).
+
+\bibitem{aronow2015dyadic}
+PM Aronow, C Samii, VA Assenova, A note on dropping clustered standard errors
+  in dyadic data.
+\newblock {\em\protect\JournalTitle{Working Paper}} (2015).
+
+\bibitem{bailey2017estimating}
+MA Bailey, A Strezhnev, E Voeten, Estimating dynamic state preferences from
+  united nations voting data.
+\newblock {\em\protect\JournalTitle{Journal of Conflict Resolution}}
+  \textbf{61}, 430--456 (2017).
+
+\bibitem{diamond1982aggregate}
+PA Diamond, Aggregate demand management in search equilibrium.
+\newblock {\em\protect\JournalTitle{Journal of Political Economy}} \textbf{90},
+  881--894 (1982).
+
+\bibitem{haldane2011systemic}
+AG Haldane, RM May, Systemic risk in banking ecosystems.
+\newblock {\em\protect\JournalTitle{Nature}} \textbf{469}, 351--355 (2011).
+
+\bibitem{acemoglu2015systemic}
+D Acemoglu, A Ozdaglar, A Tahbaz-Salehi, Systemic risk and stability in
+  financial networks.
+\newblock {\em\protect\JournalTitle{American Economic Review}} \textbf{105},
+  564--608 (2015).
+
+\bibitem{burt1992structural}
+RS Burt, {\em Structural Holes: The Social Structure of Competition}.
+\newblock (Harvard University Press), (1992).
+
+\bibitem{lenzen2012mapping}
+M Lenzen, K Kanemoto, D Moran, A Geschke, Mapping the structure of the world
+  economy.
+\newblock {\em\protect\JournalTitle{Environmental Science \& Technology}}
+  \textbf{46}, 8374--8381 (2012).
+
+\bibitem{lenzen2013building}
+M Lenzen, D Moran, K Kanemoto, A Geschke, Building eora: A global multi-region
+  input--output database at high country and sector resolution.
+\newblock {\em\protect\JournalTitle{Economic Systems Research}} \textbf{25},
+  20--49 (2013).
+
+\bibitem{johnson2012accounting}
+RC Johnson, G Noguera, Accounting for intermediates: Production sharing and
+  trade in value added.
+\newblock {\em\protect\JournalTitle{Journal of International Economics}}
+  \textbf{86}, 224--236 (2012).
+
+\bibitem{antras2013organizing}
+P Antr{\`a}s, D Chor, Organizing the global value chain.
+\newblock {\em\protect\JournalTitle{Econometrica}} \textbf{81}, 2127--2204
+  (2013).
+
+\bibitem{kaufmann2010worldwide}
+D Kaufmann, A Kraay, M Mastruzzi, The worldwide governance indicators:
+  Methodology and analytical issues.
+\newblock {\em\protect\JournalTitle{World Bank Policy Research Working Paper}}
+  (2010).
+
+\bibitem{mortensen1994job}
+DT Mortensen, CA Pissarides, Job creation and job destruction in the theory of
+  unemployment.
+\newblock {\em\protect\JournalTitle{The Review of Economic Studies}}
+  \textbf{61}, 397--415 (1994).
+
+\bibitem{cheeger1970lower}
+J Cheeger, A lower bound for the smallest eigenvalue of the laplacian.
+\newblock {\em\protect\JournalTitle{Problems in Analysis}} pp. 195--199 (1970).
+
+\bibitem{sinclair1989approximate}
+A Sinclair, M Jerrum, Approximate counting, uniform generation and rapidly
+  mixing markov chains.
+\newblock {\em\protect\JournalTitle{Information and Computation}} \textbf{82},
+  93--133 (1989).
+
+\bibitem{athey2019machine}
+S Athey, GW Imbens, Machine learning methods economists should know about.
+\newblock {\em\protect\JournalTitle{Annual Review of Economics}} \textbf{11},
+  685--725 (2019).
+
+\bibitem{battocchi2019econml}
+K Battocchi, et~al., Econml: A python package for ml-based heterogeneous
+  treatment effects estimation.
+\newblock {\em\protect\JournalTitle{Software available at
+  https://github.com/py-why/EconML}} (2019).
+
+\bibitem{ke2017lightgbm}
+G Ke, et~al., Lightgbm: A highly efficient gradient boosting decision tree.
+\newblock {\em\protect\JournalTitle{Advances in Neural Information Processing
+  Systems}} \textbf{30}, 3146--3154 (2017).
+
+\bibitem{martin2008make}
+P Martin, T Mayer, M Thoenig, Make trade not war?
+\newblock {\em\protect\JournalTitle{The Review of Economic Studies}}
+  \textbf{75}, 865--900 (2008).
+
+\bibitem{rose2007does}
+AK Rose, Does the wto make trade more stable?
+\newblock {\em\protect\JournalTitle{Open Economies Review}} \textbf{18}, 7--22
+  (2007).
+
+\bibitem{antras2014grossman}
+P Antr{\`a}s, Grossman--hart (1986) goes global: Incomplete contracts, property
+  rights, and the international organization of production.
+\newblock {\em\protect\JournalTitle{The Journal of Law, Economics, and
+  Organization}} \textbf{30}, i118--i175 (2014).
+
+\bibitem{carvalho2016supply}
+VM Carvalho, M Nirei, YU Saito, A Tahbaz-Salehi, Supply chain disruptions:
+  Evidence from the great east japan earthquake.
+\newblock {\em\protect\JournalTitle{Quarterly Journal of Economics}}
+  \textbf{136}, 1255--1321 (2016).
+
+\bibitem{barrot2016input}
+JN Barrot, J Sauvagnat, Input specificity and the propagation of idiosyncratic
+  shocks in production networks.
+\newblock {\em\protect\JournalTitle{Quarterly Journal of Economics}}
+  \textbf{131}, 1543--1592 (2016).
+
+\bibitem{nunn2007relationship}
+N Nunn, Relationship-specificity, incomplete contracts, and the pattern of
+  trade.
+\newblock {\em\protect\JournalTitle{Quarterly Journal of Economics}}
+  \textbf{122}, 569--600 (2007).
+
+\bibitem{stadler2021pymrio}
+K Stadler, Pymrio---a python based multi-regional input-output analysis
+  toolbox.
+\newblock {\em\protect\JournalTitle{Journal of Open Source Software}}
+  \textbf{6}, 3642 (2021).
+
+\end{thebibliography}

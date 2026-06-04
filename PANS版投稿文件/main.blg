@@ -1,0 +1,53 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: pnas-new.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Database file #1: references.bib
+Warning--empty volume in aronow2015dyadic
+Warning--empty volume in kaufmann2010worldwide
+Warning--empty volume in cheeger1970lower
+Warning--empty volume in battocchi2019econml
+You've used 33 entries,
+            1916 wiz_defined-function locations,
+            706 strings with 9152 characters,
+and the built_in function-call counts, 7502 in all, are:
+= -- 770
+> -- 302
+< -- 1
++ -- 96
+- -- 63
+* -- 636
+:= -- 1152
+add.period$ -- 66
+call.type$ -- 33
+change.case$ -- 31
+chr.to.int$ -- 0
+cite$ -- 37
+duplicate$ -- 303
+empty$ -- 677
+format.name$ -- 63
+if$ -- 1646
+int.to.chr$ -- 0
+int.to.str$ -- 33
+missing$ -- 35
+newline$ -- 135
+num.names$ -- 33
+pop$ -- 47
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 134
+stack$ -- 0
+substring$ -- 706
+swap$ -- 46
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 4
+while$ -- 89
+width$ -- 35
+write$ -- 327
+(There were 4 warnings)
